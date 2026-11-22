@@ -3,7 +3,7 @@ Welcome to the More_Balls wiki!
 
 ---
 
-这里是 `[更多球] More_Balls` 的详细数据与机制说明。
+这里是 `[旋转工艺] Rotation_Craft` 的详细数据与机制说明。
 **README 只保留项目层面的介绍，具体数值看这里。**
 
 ---
